@@ -1,0 +1,4 @@
+/* Remove default Vite styles — all styles live in App.css */
+body {
+  margin: 0;
+}
